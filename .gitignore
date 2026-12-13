@@ -1,0 +1,28 @@
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Original and processed datasets
+dataset/
+results/*.csv
+!results/model_comparison.csv
+
+# Training and testing data
+results/X_train.csv
+results/X_test.csv
+results/y_train.csv
+results/y_test.csv
+
+# Keep generated visualizations
+# Keep the saved trained model if reasonably sized
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary files
+*.log

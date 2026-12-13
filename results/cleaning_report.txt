@@ -1,0 +1,12 @@
+========== DATA CLEANING REPORT ==========
+Original records: 225745
+Records removed (negative duration): 2
+Infinite values replaced: 64
+Negative rate values replaced: 0
+Negative IAT values replaced: 112
+Duplicate records removed: 2633
+Missing numerical values handled: 172
+Final records: 223110
+Final columns: 79
+Remaining missing values: 0
+Output file: E:\Network_Traffic_Analysis\results\friday_ddos_cleaned.csv

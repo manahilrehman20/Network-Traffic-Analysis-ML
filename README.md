@@ -213,6 +213,20 @@ Enter the requested traffic feature values to receive a BENIGN or DDoS predictio
 - Explore live network traffic integration.
 - Improve the dashboard with additional evaluation metrics.
 
+## Dashboard Screenshots
+
+### Dashboard Overview
+![Dashboard Overview](screenshots/dashboard-overview.png)
+
+### Traffic Analysis
+![Traffic Analysis](screenshots/traffic-analysis.png)
+
+### Model Performance
+![Model Performance](screenshots/model-performance.png)
+
+### Traffic Prediction
+![Traffic Prediction](screenshots/traffic-prediction.png)
+
 ## Author
 
 **Cybersecurity and Data Science Student**

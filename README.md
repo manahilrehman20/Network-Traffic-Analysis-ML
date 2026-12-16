@@ -138,7 +138,7 @@ Some generated datasets and intermediate CSV files are excluded from the GitHub 
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/feeharehman20-spec/Network-Traffic-Analysis-ML.git
+git clone https://github.com/manahilrehman20/Network-Traffic-Analysis-ML.git
 ```
 
 ### 2. Navigate to the project folder
